@@ -13,7 +13,7 @@
         <span><i class="bi bi-clock"></i> {{ $post->created_at->format('Y-m-d H:i') }}</span>
       </div>
       <p class="card-text" style="font-size:1.15rem; line-height:1.8;">
-        {{ $post->body }}
+        {{ $post->content }}
       </p>
       <div class="mt-4 d-flex gap-2">
         <a href="{{ route('posts.index') }}" class="btn btn-outline-secondary">Back to Posts</a>
